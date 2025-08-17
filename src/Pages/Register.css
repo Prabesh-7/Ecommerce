@@ -1,0 +1,86 @@
+.login-bg {
+  min-height: 100vh;
+  background: #dbdbdb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.10);
+  max-width: 350px;
+  width: 100%;
+  border: 2px solid #3c2c35;
+}
+
+.login-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #111;
+  text-align: center;
+  font-weight: 700;
+}
+
+.login-header h2 {
+  margin: 0.5rem 0 1.5rem 0;
+  font-size: 1.2rem;
+  color: #3c2c35;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.login-form h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+
+.register-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 1.2rem 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #3c2c35;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #3c2c35;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  background: #f7f7fa;
+}
+
+
+
+.login-btn {
+  width: 100%;
+  padding: 0.7rem 0;
+  background: #010101;
+  color: #e4e1e1;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
